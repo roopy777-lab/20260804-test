@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  /* Brand scale approximating Wanted's blue-violet identity (per user request
+     to reference Figma's "Wanted Design System"; exact hex values from that
+     file weren't readable via WebFetch, so this is a deliberate approximation
+     rather than a pixel-accurate match). brand-600 is the primary action
+     color used for buttons, active nav state, and focus rings. */
+  --brand-50: #eef0ff;
+  --brand-100: #e1e4ff;
+  --brand-200: #c7cbff;
+  --brand-300: #a5abff;
+  --brand-400: #8079ff;
+  --brand-500: #6152f5;
+  --brand-600: #4b3cec;
+  --brand-700: #3c2ec4;
+  --brand-800: #302690;
+  --brand-900: #241d63;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Exposed as bg-brand-N, text-brand-N, border-brand-N utilities. */
+  --color-brand-50: var(--brand-50);
+  --color-brand-100: var(--brand-100);
+  --color-brand-200: var(--brand-200);
+  --color-brand-300: var(--brand-300);
+  --color-brand-400: var(--brand-400);
+  --color-brand-500: var(--brand-500);
+  --color-brand-600: var(--brand-600);
+  --color-brand-700: var(--brand-700);
+  --color-brand-800: var(--brand-800);
+  --color-brand-900: var(--brand-900);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
